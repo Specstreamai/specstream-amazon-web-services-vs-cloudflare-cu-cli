@@ -1,0 +1,51 @@
+Company,Domain,Adoption Status,Domain Authority,Country,Hiring Status,Source URL
+GitHub,github.com,Uses Both,85,United States,Not hiring,https://docs.github.com/en/site-policy/privacy-policies/github-subprocessors
+Paypal,paypal.com,Uses Amazon Web Services only,80,France,Not hiring,https://developer.paypal.com/braintree/in-person/legacy/reference/paypal-braintree-sub-processors/
+Cloudflare,cloudflare.com,Uses Amazon Web Services only,79,Global,Not hiring,https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/
+Zendesk,zendesk.com,Uses Both,77,United States,Hiring (7 open roles),https://support.zendesk.com/hc/en-us/articles/4408883061530-Sub-processor-Policy
+HubSpot Sub Processors Page,hubspot.com,Uses Both,76,United States,Not hiring,https://legal.hubspot.com/sub-processors-page
+Box,box.com,Uses Amazon Web Services only,75,United States,Hiring (6 open roles),https://web.mktg.box.com/en-ca/legal/subprocessors
+OpenAI,openai.com,Uses Both,75,United States,Not hiring,https://openai.com/policies/sub-processor-list/
+Stack Overflow,stackoverflow.com,Uses Cloudflare only,75,United States,Not hiring,https://policies.stackoverflow.co/internal/subprocessor-list
+Deloitte,deloitte.com,Uses Amazon Web Services only,74,United States,Hiring (9356 open roles),https://www.deloitte.com/nl/nl/legal/subprocessors.html
+Mailchimp,mailchimp.com,Uses Amazon Web Services only,74,United States,Not hiring,https://mailchimp.com/legal/subprocessors/
+SurveyMonkey,surveymonkey.com,Uses Amazon Web Services only,74,United States,Not hiring,https://de.surveymonkey.com/mp/legal/subprocessor-list/
+Typeform,typeform.com,Uses Amazon Web Services only,73,Spain,Not hiring,https://trust.typeform.com/subprocessors
+Qualtrics,qualtrics.com,Uses Both,72,United States,Hiring (10 open roles),https://www.qualtrics.com/subprocessor-list/
+Stripe,stripe.com,Uses Amazon Web Services only,71,United States,Hiring (193 open roles),https://stripe.com/en-ch/legal/service-providers
+Jotform,jotform.com,Uses Amazon Web Services only,71,United States,Not hiring,https://www.jotform.com/subprocessors/
+Semrush,semrush.com,Uses Amazon Web Services only,71,United States,Not hiring,https://de.semrush.com/company/legal/sub-processors/
+Atlassian,atlassian.com,Uses Both,70,United States,Hiring (487 open roles),https://www.atlassian.com/legal/sub-processors
+Hootsuite,hootsuite.com,Uses Both,70,Global,Not hiring,https://www.hootsuite.com/legal/subprocessor-list
+Stackexchange,stackexchange.com,Uses Cloudflare only,70,United States,Not hiring,https://policies.stackoverflow.co/internal/subprocessor-list
+Asana,asana.com,Uses Both,69,United States,Hiring (133 open roles),https://asana.com/it/terms/subprocessors
+Docker,docker.com,Uses Both,69,United States,Not hiring,https://www.docker.com/trust/privacy/sub-processors/
+Figma,figma.com,Uses Both,69,United States,Not hiring,https://www.figma.com/sub-processors/
+HackerOne,hackerone.com,Uses Both,69,United States,Not hiring,https://www.hackerone.com/terms/subprocessors
+DomainTools,domaintools.com,Uses Amazon Web Services only,68,United States,Not hiring,https://trust.domaintools.com/subprocessors
+monday.com Legal Portal,monday.com,Uses Both,68,Global,Not hiring,https://monday.com/l/privacy/sub-processors-subsidiaries-support/
+Redis,redis.io,Uses Amazon Web Services only,68,United States,Not hiring,https://redis.io/legal/subprocessors/
+SOPHOS,sophos.com,Uses Amazon Web Services only,68,United States,Not hiring,https://www.sophos.com/en-gb/legal/sub-processor
+Sprout Social,sproutsocial.com,Uses Both,68,United States,Not hiring,https://sproutsocial.com/de/legal/subprocessors/
+WP Engine,wpengine.com,Uses Both,68,United States,Not hiring,https://wpengine.com/legal/sub-processor-list
+Zapier,zapier.com,Uses Amazon Web Services only,68,United States,Not hiring,https://zapier.com/legal/subprocessors
+Gallup.com,gallup.com,Uses Amazon Web Services only,67,United States,Not hiring,https://www.gallup.com/329909/sub-processor.aspx
+Smartsheet,smartsheet.com,Uses Amazon Web Services only,67,United States,Not hiring,https://jp.smartsheet.com/legal/subprocessors
+XING,xing.com,Uses Amazon Web Services only,66,Germany,Hiring (4310 open roles),https://trust.xing.com/subprocessors
+HP® Official Site,hp.com,Uses Amazon Web Services only,66,Thailand,Hiring (539 open roles),https://www.hp.com/us-en/privacy/polysubprocessors.html
+Credly,credly.com,Uses Amazon Web Services only,66,United States,Not hiring,https://info.credly.com/subprocessor-listing
+Twilio,twilio.com,Uses Amazon Web Services only,66,United States,Not hiring,https://www.twilio.com/en-us/legal/sub-processors
+Webflow,webflow.com,Uses Cloudflare only,66,United States,Not hiring,https://webflow.com/legal/subprocessors
+Okta,okta.com,Uses Both,65,United States,Hiring (490 open roles),https://www.okta.com/legal/trustandcompliance/subprocessors/
+Workable,workable.com,Uses Both,65,Nigeria,Hiring (181 open roles),https://www.workable.com/subprocessors
+Ahrefs,ahrefs.com,Uses Both,65,Singapore,Not hiring,https://ahrefs.com/legal/subprocessors-list
+Cloudinary,cloudinary.com,Uses Both,65,Global,Not hiring,https://cloudinary.com/trust/subprocessors
+Epic Online Services,epicgames.com,Uses Both,65,United States,Not hiring,https://onlineservices.epicgames.com/services/terms/subprocessors
+Freshworks,freshworks.com,Uses Both,65,United States,Not hiring,https://www.freshworks.com/privacy/sub-processor/
+Perplexity AI,perplexity.ai,Uses Both,65,United States,Not hiring,https://trust.perplexity.ai/subprocessors
+Twilio,segment.com,Uses Amazon Web Services only,65,United States,Not hiring,https://www.twilio.com/en-us/legal/sub-processors
+Zoom,zoom.com,Uses Both,65,United States,Not hiring,https://www.zoom.com/en/trust/subprocessors/?cms_guid=false
+Elastic,elastic.co,Uses Both,64,United States,Hiring (285 open roles),https://www.elastic.co/agreements/external_subprocessors
+Airtable,airtable.com,Uses Amazon Web Services only,64,United States,Not hiring,https://www.airtable.com/company/subprocessors
+Branch,branch.io,Uses Amazon Web Services only,64,United States,Not hiring,https://trust.branch.io/subprocessors
+ClickUp,clickup.com,Uses Amazon Web Services only,64,United States,Not hiring,https://clickup.com/terms/dpa/subprocessors
